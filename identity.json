@@ -896,6 +896,14 @@
         "pretraininglanguagemodelsfordiachroniclinguisticchangediscovery"
       ]
     },
+    "fittschen2026what": {
+      "arxiv": "2611.35333",
+      "s2": "296542185",
+      "scholar_id": "8b8IhUYAAAAJ:xtoqd-5pKcoC",
+      "titles": [
+        "whatsurvivestheresetinductioncircuitsinnaturallanguageprepretraining"
+      ]
+    },
     "gaber2026why": {
       "arxiv": "2609.19291",
       "dblp": "journals/corr/abs-2609-19291",
@@ -943,6 +951,8 @@
     },
     "habba2026growing": {
       "arxiv": "2604.12843",
+      "dblp": "journals/corr/abs-2604-12843",
+      "doi": "10.48550/arxiv.2604.12843",
       "s2": "295303970",
       "scholar_id": "8b8IhUYAAAAJ:HE397vMXCloC",
       "titles": [

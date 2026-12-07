@@ -2,36 +2,36 @@
   "_comment": "Content hashes of each step's inputs and outputs as of its last successful run, used to skip work whose inputs have not changed and to notice output that was since edited away. Safe to delete: the next run redoes everything.",
   "steps": {
     "build_bib": {
-      "completed_at": "2026-11-23T09:22:07",
-      "completed_epoch": 1795418527,
+      "completed_at": "2026-12-07T09:12:34",
+      "completed_epoch": 1796627554,
       "inputs": {
-        "citations.csv": "0a83f48ec4b42e5f",
-        "orig.bib": "2d9f39aa453f4588",
-        "papers.csv": "6733507e4988b192",
+        "citations.csv": "ae3d35dbf7d1504a",
+        "orig.bib": "254b7f3ab908eec0",
+        "papers.csv": "1575520e41e38e3e",
         "venues.yaml": "baf4a6442b48d9d3"
       },
       "outputs": {
-        "Wzmn.bib": "17ab0ca748dbc09c"
+        "Wzmn.bib": "281babb7c9456634"
       }
     },
     "fetch": {
-      "completed_at": "2026-11-23T08:37:34",
-      "completed_epoch": 1795415854,
+      "completed_at": "2026-12-07T08:37:36",
+      "completed_epoch": 1796625456,
       "inputs": {
-        "citations.csv": "0a83f48ec4b42e5f"
+        "citations.csv": "ae3d35dbf7d1504a"
       },
       "outputs": {}
     },
     "rebuild_tex": {
-      "completed_at": "2026-11-23T09:22:07",
-      "completed_epoch": 1795418527,
+      "completed_at": "2026-12-07T09:12:34",
+      "completed_epoch": 1796627554,
       "inputs": {
-        "Wzmn.bib": "17ab0ca748dbc09c",
+        "Wzmn.bib": "281babb7c9456634",
         "config.py": "3acabb96798db34d",
-        "profile_stats.json": "6cb57c9f198c109d"
+        "profile_stats.json": "ee8ccaaa5302bced"
       },
       "outputs": {
-        "main.tex": "77f7450ab048f3c9"
+        "main.tex": "b05f74cd26860cad"
       }
     },
     "resolve": {
