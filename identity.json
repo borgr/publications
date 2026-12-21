@@ -950,6 +950,11 @@
       ]
     },
     "habba2026growing": {
+      "_conflicts": {
+        "doi": [
+          "10.52202/087202-0794"
+        ]
+      },
       "arxiv": "2604.12843",
       "dblp": "journals/corr/abs-2604-12843",
       "doi": "10.48550/arxiv.2604.12843",
@@ -986,6 +991,11 @@
       ]
     },
     "huang2026llmsbenefitwords": {
+      "_conflicts": {
+        "doi": [
+          "10.52202/087202-0306"
+        ]
+      },
       "arxiv": "2602.24287",
       "dblp": "journals/corr/abs-2602-24287",
       "doi": "10.48550/arXiv.2602.24287",
